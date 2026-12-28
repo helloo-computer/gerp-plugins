@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "gerp": {
+      "url": "https://www.getgerp.com/mcp",
+      "type": "streamable-http",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://www.getgerp.com/authorize",
+            "tokenUrl": "https://www.getgerp.com/token",
+            "resource": "https://www.getgerp.com/mcp",
+            "client": {
+              "mode": "provided",
+              "clientId": "gerp-openai",
+              "tokenEndpointAuthMethod": "none"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "gerp",
+  "version": "1.0.0",
+  "author": {
+    "name": "gERP"
+  },
+  "homepage": "https://www.getgerp.com",
+  "repository": "https://github.com/helloo-computer/gerp-plugins",
+  "license": "Proprietary",
+  "description": "Set up a business in gERP, find records, compare totals and run reports. With permission, update records, manage tasks and run workflows."
+}

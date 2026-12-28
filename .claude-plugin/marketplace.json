@@ -1,0 +1,16 @@
+{
+  "name": "gerp-plugins",
+  "owner": {
+    "name": "gERP"
+  },
+  "metadata": {
+    "description": "Set up a business in gERP, find records, compare totals and run reports. With permission, update records, manage tasks and run workflows."
+  },
+  "plugins": [
+    {
+      "name": "gerp",
+      "source": "./claude",
+      "description": "Set up a business in gERP, find records, compare totals and run reports. With permission, update records, manage tasks and run workflows."
+    }
+  ]
+}

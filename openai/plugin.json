@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gerp",
+  "version": "1.0.0",
+  "author": {
+    "name": "gERP"
+  },
+  "homepage": "https://www.getgerp.com",
+  "repository": "https://github.com/helloo-computer/gerp-plugins",
+  "license": "Proprietary",
+  "description": "Set up a business in gERP, find records, compare totals and run reports. With permission, update records, manage tasks and run workflows.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "gERP",
+        "shortDescription": "Find records, run reports and update your business in gERP",
+        "longDescription": "Set up a business in gERP, find records, compare totals and run reports. With permission, update records, manage tasks and run workflows.",
+        "developerName": "gERP",
+        "category": "Productivity",
+        "websiteURL": "https://www.getgerp.com",
+        "privacyPolicyURL": "https://www.getgerp.com/privacy",
+        "termsOfServiceURL": "https://www.getgerp.com/terms",
+        "supportURL": "https://www.getgerp.com/docs",
+        "logo": "./assets/gerp.png",
+        "composerIcon": "./assets/gerp.png",
+        "defaultPrompt": [
+          "What reports can I run for my business?",
+          "Help me describe my business for gERP."
+        ]
+      }
+    }
+  }
+}

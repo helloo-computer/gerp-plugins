@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gerp": {
+      "type": "http",
+      "url": "https://www.getgerp.com/mcp",
+      "oauth": {
+        "clientId": "gerp-claude"
+      }
+    }
+  }
+}
